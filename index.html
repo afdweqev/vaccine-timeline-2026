@@ -48,8 +48,34 @@
     .subtitle { margin: 0; opacity: .92; font-size: 14px; }
     .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .meta span { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: 4px 10px; font-size: 12px; }
-    .meta a.repo-link { background: rgba(255,255,255,.92); border: 1px solid rgba(255,255,255,.5); border-radius: 999px; padding: 4px 10px; font-size: 12px; color: #0f3d5c; text-decoration: none; font-weight: 700; }
-    .meta a.repo-link:hover { background: #fff; text-decoration: underline; }
+    .repo-banner {
+      margin-top: 18px;
+      background: linear-gradient(135deg, #eff6ff 0%, #eef2ff 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 5px solid var(--note);
+      padding: 15px 18px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .repo-banner .rb-text { font-size: 14px; color: #1e3a8a; }
+    .repo-banner .rb-text strong { font-size: 15px; }
+    .repo-banner a {
+      display: inline-block;
+      background: var(--note);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .repo-banner a:hover { background: #1741b0; text-decoration: none; }
     .callout {
       margin-top: 18px;
       background: var(--warn-bg);
@@ -261,9 +287,13 @@
       <span>按2026版重排：2026-12-10</span>
       <span>免费依据：国疾控卫免发〔2026〕16号</span>
       <span>自费项：以疫苗说明书和接种门诊为准</span>
-      <a class="repo-link" href="https://github.com/afdweqev/vaccine-timeline-2026" target="_blank" rel="noopener">GitHub 仓库：源码与项目说明 ↗</a>
     </div>
   </header>
+
+  <div class="repo-banner">
+    <div class="rb-text"><strong>GitHub 开源仓库</strong>　本时间轴的源码、更新记录与项目说明均公开在此，欢迎查看、提出建议或自行修改。</div>
+    <a href="https://github.com/afdweqev/vaccine-timeline-2026" target="_blank" rel="noopener">访问 GitHub 仓库 ↗</a>
+  </div>
 
   <div class="callout">
     <strong>本版按 2026 版程序重排：</strong>免费百白破改为 <strong>2、4、6、18月龄和6周岁各1剂</strong>；白破疫苗仅用于<strong>7—11周岁补种</strong>，已移出常规0—6岁程序；新增<strong>13周岁免费双价HPV两剂</strong>（间隔6个月）。自费疫苗自身的说明书程序未改变，本图按新的免费节点重新对齐替代关系；月龄错位处已标注。实际接种须以儿童预防接种证、当地门诊评估和具体疫苗说明书为准。
